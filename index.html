@@ -1,0 +1,2120 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Puma & 先生｜首爾＋釜山 BTS 演唱會 5日朝聖之旅</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Gowun+Dodum&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --purple-deep: #5B2C87;
+    --purple: #8E44AD;
+    --purple-light: #C9A8E6;
+    --purple-pastel: #F3E9FB;
+    --pink: #FF6BAA;
+    --pink-soft: #FFD4E5;
+    --coral: #FF8B70;
+    --cream: #FFF8F0;
+    --gold: #D4A24C;
+    --teal: #2BB3B9;
+    --teal-deep: #1A6F77;
+    --ink: #1F1B2E;
+    --ink-soft: #4A4361;
+    --paper: #FBF7F2;
+    --line: rgba(91, 44, 135, 0.15);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Noto Serif TC', 'Gowun Dodum', serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* 背景紋理 */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 20% 30%, rgba(201, 168, 230, 0.15) 0%, transparent 50%),
+      radial-gradient(circle at 80% 70%, rgba(255, 212, 229, 0.12) 0%, transparent 50%),
+      radial-gradient(circle at 50% 100%, rgba(43, 179, 185, 0.08) 0%, transparent 60%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* Hero 區 */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    padding: 60px 8% 80px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(135deg, #2C1346 0%, #5B2C87 45%, #8E44AD 100%);
+    color: white;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -15%;
+    right: -10%;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(255, 107, 170, 0.4) 0%, transparent 70%);
+    border-radius: 50%;
+    filter: blur(60px);
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -10%;
+    left: -10%;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(43, 179, 185, 0.35) 0%, transparent 70%);
+    border-radius: 50%;
+    filter: blur(80px);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .hero-label {
+    display: inline-block;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 14px;
+    letter-spacing: 0.3em;
+    padding: 8px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 100px;
+    margin-bottom: 30px;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 8vw, 110px);
+    font-weight: 700;
+    line-height: 0.95;
+    margin-bottom: 16px;
+    letter-spacing: -0.02em;
+  }
+
+  .hero h1 .accent {
+    font-style: italic;
+    background: linear-gradient(120deg, #FFD4E5, #FF6BAA, #D4A24C);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .hero-subtitle {
+    font-family: 'Noto Serif TC', serif;
+    font-size: clamp(18px, 2.2vw, 26px);
+    font-weight: 400;
+    max-width: 700px;
+    margin-top: 20px;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 50px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .meta-item .label {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 13px;
+    opacity: 0.7;
+    letter-spacing: 0.1em;
+  }
+
+  .meta-item .value {
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  /* 紫色光暈動畫 */
+  .floating-purple {
+    position: absolute;
+    pointer-events: none;
+    opacity: 0.6;
+  }
+  .floating-purple.heart-1 {
+    top: 15%; right: 12%;
+    font-size: 60px;
+    animation: float 6s ease-in-out infinite;
+  }
+  .floating-purple.heart-2 {
+    bottom: 25%; right: 25%;
+    font-size: 40px;
+    animation: float 8s ease-in-out infinite 1s;
+  }
+  .floating-purple.heart-3 {
+    top: 30%; left: 5%;
+    font-size: 30px;
+    animation: float 7s ease-in-out infinite 2s;
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(8deg); }
+  }
+
+  /* 區段標題 */
+  section { position: relative; z-index: 1; }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 8%;
+  }
+
+  .section-title {
+    display: flex;
+    align-items: baseline;
+    gap: 20px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+  }
+
+  .section-num {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 28px;
+    color: var(--pink);
+    font-weight: 500;
+  }
+
+  .section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4.5vw, 56px);
+    font-weight: 700;
+    color: var(--purple-deep);
+    letter-spacing: -0.01em;
+    line-height: 1.1;
+  }
+
+  .section-title .kor {
+    font-family: 'Gaegu', cursive;
+    font-size: 22px;
+    color: var(--ink-soft);
+    margin-left: auto;
+  }
+
+  .section-intro {
+    max-width: 700px;
+    font-size: 17px;
+    color: var(--ink-soft);
+    margin-bottom: 40px;
+  }
+
+  /* 概覽卡片 */
+  .overview-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+
+  .overview-card {
+    background: white;
+    border-radius: 20px;
+    padding: 24px 20px;
+    box-shadow: 0 4px 20px rgba(91, 44, 135, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid var(--line);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .overview-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    height: 4px; width: 100%;
+    background: linear-gradient(90deg, var(--purple), var(--pink));
+  }
+
+  .overview-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(91, 44, 135, 0.15);
+  }
+
+  .overview-card .day-num {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--pink);
+    letter-spacing: 0.1em;
+    margin-bottom: 6px;
+  }
+
+  .overview-card .date {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--purple-deep);
+    margin-bottom: 12px;
+  }
+
+  .overview-card .theme {
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+
+  /* 日程區塊 */
+  .day-section {
+    margin-bottom: 80px;
+    background: white;
+    border-radius: 28px;
+    padding: 50px;
+    box-shadow: 0 8px 40px rgba(91, 44, 135, 0.06);
+    border: 1px solid var(--line);
+    position: relative;
+  }
+
+  .day-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 2px dashed var(--purple-light);
+    flex-wrap: wrap;
+  }
+
+  .day-badge {
+    flex-shrink: 0;
+    width: 110px; height: 110px;
+    background: linear-gradient(135deg, var(--purple), var(--pink));
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 20px rgba(142, 68, 173, 0.3);
+  }
+
+  .day-badge .small {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 14px;
+    opacity: 0.9;
+  }
+
+  .day-badge .big {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .day-info {
+    flex: 1;
+    min-width: 240px;
+  }
+
+  .day-info .date-line {
+    font-family: 'Gaegu', cursive;
+    font-size: 22px;
+    color: var(--teal-deep);
+    margin-bottom: 6px;
+  }
+
+  .day-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 3.5vw, 42px);
+    font-weight: 700;
+    color: var(--purple-deep);
+    margin-bottom: 8px;
+    line-height: 1.1;
+  }
+
+  .day-info .tagline {
+    color: var(--ink-soft);
+    font-size: 16px;
+  }
+
+  /* 時間軸 */
+  .timeline {
+    position: relative;
+    padding-left: 30px;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 8px; top: 8px; bottom: 8px;
+    width: 2px;
+    background: linear-gradient(180deg, var(--pink), var(--purple), var(--teal));
+  }
+
+  .timeline-item {
+    position: relative;
+    padding-bottom: 30px;
+  }
+
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -30px; top: 10px;
+    width: 18px; height: 18px;
+    background: white;
+    border: 3px solid var(--pink);
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px rgba(255, 107, 170, 0.15);
+  }
+
+  .timeline-item.purple::before { border-color: var(--purple); box-shadow: 0 0 0 4px rgba(142, 68, 173, 0.15); }
+  .timeline-item.teal::before { border-color: var(--teal); box-shadow: 0 0 0 4px rgba(43, 179, 185, 0.15); }
+  .timeline-item.gold::before { border-color: var(--gold); box-shadow: 0 0 0 4px rgba(212, 162, 76, 0.15); }
+
+  .timeline-time {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--pink);
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+    display: inline-block;
+    padding: 2px 12px;
+    background: var(--pink-soft);
+    border-radius: 100px;
+  }
+
+  .timeline-item.purple .timeline-time { color: var(--purple-deep); background: var(--purple-pastel); }
+  .timeline-item.teal .timeline-time { color: var(--teal-deep); background: rgba(43, 179, 185, 0.12); }
+  .timeline-item.gold .timeline-time { color: #8B6914; background: rgba(212, 162, 76, 0.18); }
+
+  .timeline-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--purple-deep);
+    margin-top: 6px;
+    margin-bottom: 8px;
+    font-family: 'Noto Serif TC', serif;
+  }
+
+  .timeline-desc {
+    color: var(--ink-soft);
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .timeline-desc strong {
+    color: var(--ink);
+    font-weight: 700;
+  }
+
+  /* 交通資訊框 */
+  .transport-box {
+    background: linear-gradient(135deg, #FFF8F0 0%, #FFE9D6 100%);
+    border-left: 4px solid var(--coral);
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin-top: 14px;
+    font-size: 15px;
+  }
+
+  .transport-box.metro {
+    background: linear-gradient(135deg, #F3E9FB 0%, #E8D9F5 100%);
+    border-left-color: var(--purple);
+  }
+
+  .transport-box.train {
+    background: linear-gradient(135deg, #E8F8F9 0%, #D4F0F2 100%);
+    border-left-color: var(--teal);
+  }
+
+  .transport-box .icon-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 8px;
+    font-size: 14px;
+    letter-spacing: 0.05em;
+  }
+
+  .transport-box .icon-row .ico {
+    font-size: 18px;
+  }
+
+  .transport-box ol, .transport-box ul {
+    margin-left: 22px;
+    color: var(--ink-soft);
+  }
+
+  .transport-box li {
+    margin-bottom: 4px;
+    line-height: 1.6;
+  }
+
+  .transport-box .line-tag {
+    display: inline-block;
+    width: 22px; height: 22px;
+    border-radius: 50%;
+    color: white;
+    text-align: center;
+    line-height: 22px;
+    font-weight: 700;
+    font-size: 13px;
+    font-family: 'Inter', sans-serif;
+    margin: 0 2px;
+    vertical-align: middle;
+  }
+  .line-tag.l5 { background: #7E5BAB; }
+  .line-tag.l6 { background: #B57030; }
+  .line-tag.l9 { background: #B7995C; }
+  .line-tag.l2 { background: #00A84D; }
+  .line-tag.l1 { background: #0052A4; }
+  .line-tag.l3 { background: #EF7C1C; }
+  .line-tag.l4 { background: #00A2D1; }
+  .line-tag.arex { background: #6E2C84; }
+  .line-tag.ktx { background: #003876; font-size: 10px; }
+
+  /* 推薦卡片 grid */
+  .rec-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+  }
+
+  .rec-card {
+    background: var(--cream);
+    border-radius: 16px;
+    padding: 20px;
+    border: 1px solid var(--line);
+    transition: all 0.3s ease;
+  }
+
+  .rec-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--pink);
+    background: white;
+    box-shadow: 0 8px 20px rgba(255, 107, 170, 0.12);
+  }
+
+  .rec-card .tag {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 12px;
+    color: var(--pink);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .rec-card h4 {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--purple-deep);
+    margin: 4px 0 8px;
+  }
+
+  .rec-card p {
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.6;
+  }
+
+  /* 重點提示框 */
+  .highlight-box {
+    background: linear-gradient(135deg, var(--purple-deep) 0%, var(--purple) 100%);
+    color: white;
+    border-radius: 24px;
+    padding: 40px;
+    margin: 30px 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .highlight-box::before {
+    content: '💜';
+    position: absolute;
+    top: -30px; right: -30px;
+    font-size: 200px;
+    opacity: 0.1;
+    transform: rotate(15deg);
+  }
+
+  .highlight-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin-bottom: 16px;
+    font-weight: 700;
+  }
+
+  .highlight-box p {
+    font-size: 16px;
+    line-height: 1.8;
+    opacity: 0.95;
+  }
+
+  /* 演唱會專屬區 */
+  .concert-section {
+    background: linear-gradient(135deg, #1A0B2E 0%, #2C1346 50%, #5B2C87 100%);
+    color: white;
+    border-radius: 32px;
+    padding: 60px;
+    margin: 40px 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .concert-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 30% 20%, rgba(255, 107, 170, 0.3) 0%, transparent 40%),
+      radial-gradient(circle at 70% 80%, rgba(212, 162, 76, 0.25) 0%, transparent 40%);
+    pointer-events: none;
+  }
+
+  .concert-section > * { position: relative; z-index: 1; }
+
+  .concert-label {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 14px;
+    letter-spacing: 0.3em;
+    color: #FFD4E5;
+    margin-bottom: 12px;
+  }
+
+  .concert-section h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 700;
+    margin-bottom: 8px;
+    line-height: 1.1;
+  }
+
+  .concert-section .venue {
+    font-size: 18px;
+    color: #C9A8E6;
+    margin-bottom: 30px;
+  }
+
+  .concert-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 30px;
+  }
+
+  .concert-grid > div {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 18px;
+    padding: 24px;
+  }
+
+  .concert-grid h4 {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 22px;
+    color: #FFD4E5;
+    margin-bottom: 14px;
+  }
+
+  .concert-grid ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .concert-grid li {
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .concert-grid li:last-child { border-bottom: none; }
+
+  .concert-grid li strong {
+    display: block;
+    color: white;
+    font-size: 16px;
+    margin-bottom: 2px;
+  }
+
+  /* 報到/航班區塊 */
+  .flight-section {
+    background: linear-gradient(135deg, #E8F8F9 0%, #FFF8F0 100%);
+    border-radius: 28px;
+    padding: 50px;
+    margin-bottom: 60px;
+  }
+
+  .flight-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 24px;
+  }
+
+  .flight-card {
+    background: white;
+    border-radius: 20px;
+    padding: 28px;
+    border: 1px solid var(--line);
+    position: relative;
+  }
+
+  .flight-card.outbound { border-top: 5px solid var(--coral); }
+  .flight-card.inbound { border-top: 5px solid var(--teal); }
+
+  .flight-card .direction {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 14px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 6px;
+  }
+
+  .flight-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: var(--purple-deep);
+    margin-bottom: 16px;
+  }
+
+  .flight-route {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 18px 0;
+  }
+
+  .flight-point .code {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .flight-point .city {
+    font-size: 13px;
+    color: var(--ink-soft);
+    margin-top: 2px;
+  }
+
+  .flight-point .time {
+    font-size: 15px;
+    color: var(--purple);
+    font-weight: 600;
+    margin-top: 2px;
+  }
+
+  .flight-arrow {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--coral), var(--purple), var(--teal));
+    margin: 0 16px;
+    position: relative;
+  }
+
+  .flight-arrow::after {
+    content: '✈';
+    position: absolute;
+    right: -2px; top: -10px;
+    color: var(--purple);
+    font-size: 16px;
+  }
+
+  /* 報到指南 */
+  .checkin-guide {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    margin-top: 24px;
+  }
+
+  .checkin-guide h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: var(--purple-deep);
+    margin-bottom: 16px;
+  }
+
+  .checkin-steps {
+    counter-reset: stepcount;
+    list-style: none;
+    padding: 0;
+  }
+
+  .checkin-steps li {
+    counter-increment: stepcount;
+    padding: 14px 0 14px 50px;
+    position: relative;
+    border-bottom: 1px dashed var(--line);
+    font-size: 15px;
+    color: var(--ink-soft);
+    line-height: 1.7;
+  }
+  .checkin-steps li:last-child { border-bottom: none; }
+
+  .checkin-steps li::before {
+    content: counter(stepcount);
+    position: absolute;
+    left: 0; top: 14px;
+    width: 34px; height: 34px;
+    background: linear-gradient(135deg, var(--pink), var(--coral));
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 16px;
+  }
+
+  .checkin-steps li strong {
+    color: var(--ink);
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  /* 住宿小卡 */
+  .accommodation {
+    background: linear-gradient(135deg, #FFD4E5 0%, #F3E9FB 100%);
+    border-radius: 24px;
+    padding: 36px;
+    margin: 40px 0;
+  }
+
+  .accommodation .tag {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--purple-deep);
+    letter-spacing: 0.2em;
+    margin-bottom: 8px;
+  }
+
+  .accommodation h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: var(--purple-deep);
+    margin-bottom: 6px;
+  }
+
+  .accommodation .addr {
+    color: var(--ink-soft);
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+
+  .accommodation .nearest {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: white;
+    padding: 8px 16px;
+    border-radius: 100px;
+    font-size: 14px;
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  /* 注意事項區 */
+  .tips-section {
+    background: linear-gradient(135deg, var(--cream) 0%, white 100%);
+    border-radius: 28px;
+    padding: 50px;
+    margin-top: 60px;
+  }
+
+  .tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+  }
+
+  .tip-card {
+    padding: 24px;
+    background: white;
+    border-radius: 16px;
+    border-top: 4px solid var(--gold);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+  }
+
+  .tip-card:nth-child(2n) { border-top-color: var(--pink); }
+  .tip-card:nth-child(3n) { border-top-color: var(--teal); }
+  .tip-card:nth-child(4n) { border-top-color: var(--purple); }
+
+  .tip-card h4 {
+    font-size: 18px;
+    color: var(--purple-deep);
+    margin-bottom: 8px;
+    font-weight: 700;
+  }
+
+  .tip-card p {
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.7;
+  }
+
+  /* Footer */
+  footer {
+    background: var(--ink);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    margin-top: 80px;
+  }
+
+  footer .heart {
+    font-size: 32px;
+    margin-bottom: 16px;
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+  }
+
+  /* CTA 按鈕呼吸與懸停效果 */
+  .cta-button {
+    animation: ctaPulse 2.5s ease-in-out infinite;
+  }
+  .cta-button:hover {
+    transform: translateY(-3px) scale(1.03) !important;
+    box-shadow: 0 12px 32px rgba(255, 107, 170, 0.6) !important;
+    animation: none;
+  }
+  @keyframes ctaPulse {
+    0%, 100% { box-shadow: 0 8px 24px rgba(255, 107, 170, 0.4); }
+    50% { box-shadow: 0 8px 32px rgba(255, 107, 170, 0.7), 0 0 0 8px rgba(255, 107, 170, 0.15); }
+  }
+
+  footer p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    opacity: 0.7;
+    margin-bottom: 6px;
+  }
+
+  /* 響應式 */
+  @media (max-width: 900px) {
+    .overview-grid { grid-template-columns: repeat(2, 1fr); }
+    .day-section { padding: 30px 24px; }
+    .concert-grid { grid-template-columns: 1fr; }
+    .flight-grid { grid-template-columns: 1fr; }
+    .container { padding: 60px 6%; }
+    .hero { padding: 50px 6% 70px; }
+    .day-header { gap: 20px; }
+    .day-badge { width: 80px; height: 80px; }
+    .day-badge .big { font-size: 36px; }
+    .concert-section, .tips-section, .flight-section { padding: 30px 24px; }
+    .timeline { padding-left: 24px; }
+    .timeline-item::before { left: -24px; }
+  }
+
+  @media (max-width: 500px) {
+    .overview-grid { grid-template-columns: 1fr; }
+    .hero-meta { gap: 16px; }
+  }
+
+  /* 小標籤 */
+  .pill {
+    display: inline-block;
+    background: var(--purple-pastel);
+    color: var(--purple-deep);
+    padding: 3px 12px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-right: 6px;
+    margin-bottom: 4px;
+  }
+
+  .pill.pink { background: var(--pink-soft); color: #C73E7D; }
+  .pill.teal { background: rgba(43, 179, 185, 0.15); color: var(--teal-deep); }
+  .pill.gold { background: rgba(212, 162, 76, 0.2); color: #8B6914; }
+
+  /* 步行/地鐵符號 */
+  .ico-walk::before { content: '🚶'; margin-right: 4px; }
+  .ico-metro::before { content: '🚇'; margin-right: 4px; }
+  .ico-train::before { content: '🚄'; margin-right: 4px; }
+  .ico-plane::before { content: '✈️'; margin-right: 4px; }
+  .ico-time::before { content: '🕐'; margin-right: 4px; }
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="floating-purple heart-1">💜</div>
+  <div class="floating-purple heart-2">✨</div>
+  <div class="floating-purple heart-3">🎤</div>
+  <div class="hero-content">
+    <span class="hero-label">PUMA & 先生 ⋆ 2026 KOREA ARMY TRIP</span>
+    <h1>首爾 ✕ 釜山<br><span class="accent">ARIRANG</span> 朝聖之旅</h1>
+    <p class="hero-subtitle">5天4夜，從高雄飛奔金浦，穿越望遠、麻浦的清新文青巷弄，最後南下釜山亞運主競技場，與防彈一起合唱整片夜空 💜</p>
+    <div class="hero-meta">
+      <div class="meta-item">
+        <span class="label">DATES</span>
+        <span class="value">2026 / 6 / 11 → 6 / 15</span>
+      </div>
+      <div class="meta-item">
+        <span class="label">FLIGHT</span>
+        <span class="value">虎航 IT662 / IT663</span>
+      </div>
+      <div class="meta-item">
+        <span class="label">STAY</span>
+        <span class="value">Park Avenue Guesthouse</span>
+      </div>
+      <div class="meta-item">
+        <span class="label">MAIN EVENT</span>
+        <span class="value">BTS WORLD TOUR 'ARIRANG'</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ 概覽 ============ -->
+<section class="container">
+  <div class="section-title">
+    <span class="section-num">— 01</span>
+    <h2>Trip at a Glance</h2>
+    <span class="kor">한눈에 보기</span>
+  </div>
+  <p class="section-intro">五天行程一秒掌握。每一天主題清晰、節奏鬆緊有致——前兩天悠閒探索首爾、第三天南下釜山看演唱會、第四天逛釜山或回首爾、第五天回程，行李也買得開心、回得安心。</p>
+
+  <div class="overview-grid">
+    <div class="overview-card">
+      <div class="day-num">— DAY 01 —</div>
+      <div class="date">6/11 (四)</div>
+      <div class="theme">高雄飛金浦<br>抵達麻浦・弘大初夜遊</div>
+    </div>
+    <div class="overview-card">
+      <div class="day-num">— DAY 02 —</div>
+      <div class="date">6/12 (五)</div>
+      <div class="theme">景福宮・北村<br>益善洞・廣藏市場</div>
+    </div>
+    <div class="overview-card">
+      <div class="day-num">— DAY 03 —</div>
+      <div class="date">6/13 (六)</div>
+      <div class="theme">KTX 南下釜山<br>💜 演唱會後包車回首爾</div>
+    </div>
+    <div class="overview-card">
+      <div class="day-num">— DAY 04 —</div>
+      <div class="date">6/14 (日)</div>
+      <div class="theme">睡飽再出門<br>聖水洞 ✕ 林蔭大道</div>
+    </div>
+    <div class="overview-card">
+      <div class="day-num">— DAY 05 —</div>
+      <div class="date">6/15 (一)</div>
+      <div class="theme">明洞補貨<br>飛回高雄</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 航班 ============ -->
+<section class="container" style="padding-top: 0;">
+  <div class="section-title">
+    <span class="section-num">— 02</span>
+    <h2>Flight Info & Check-in Guide</h2>
+    <span class="kor">항공 정보</span>
+  </div>
+  <p class="section-intro">虎航是廉航，登機準時又準狠，櫃台關閉前 1 小時就停辦——別像 PTT 鄉民那樣壓線到。以下是航班資訊與最完整的高雄機場報到流程。</p>
+
+  <div class="flight-section">
+    <div class="flight-grid">
+      <!-- 去程 -->
+      <div class="flight-card outbound">
+        <span class="direction">— Outbound 去程 —</span>
+        <h4>IT662 ✈ 飛往首爾</h4>
+        <div class="flight-route">
+          <div class="flight-point">
+            <div class="code">KHH</div>
+            <div class="city">高雄</div>
+            <div class="time">16:00</div>
+          </div>
+          <div class="flight-arrow"></div>
+          <div class="flight-point">
+            <div class="code">GMP</div>
+            <div class="city">金浦</div>
+            <div class="time">19:45</div>
+          </div>
+        </div>
+        <p style="font-size: 14px; color: var(--ink-soft);">📅 2026/06/11（週四）｜飛行時間約 3h45m</p>
+      </div>
+
+      <!-- 回程 -->
+      <div class="flight-card inbound">
+        <span class="direction">— Inbound 回程 —</span>
+        <h4>IT663 ✈ 返回高雄</h4>
+        <div class="flight-route">
+          <div class="flight-point">
+            <div class="code">GMP</div>
+            <div class="city">金浦</div>
+            <div class="time">20:35</div>
+          </div>
+          <div class="flight-arrow"></div>
+          <div class="flight-point">
+            <div class="code">KHH</div>
+            <div class="city">高雄</div>
+            <div class="time">22:40</div>
+          </div>
+        </div>
+        <p style="font-size: 14px; color: var(--ink-soft);">📅 2026/06/15（週一）｜飛行時間約 3h05m</p>
+      </div>
+    </div>
+
+    <!-- 報到指南 -->
+    <div class="checkin-guide">
+      <h4>🛫 高雄小港機場虎航報到完整步驟</h4>
+      <ol class="checkin-steps">
+        <li>
+          <strong>抵達時間建議：14:00 前到機場（起飛前 2 小時）</strong>
+          虎航櫃台在<strong>起飛前 3 小時開放、前 1 小時關閉</strong>，廉航準時關櫃絕不通融。可搭高雄捷運紅線到「高雄國際機場站」，從捷運出口找電梯直上 2 樓進入國際線航廈。
+        </li>
+        <li>
+          <strong>航廈位置：國際線航廈 3 樓出境大廳</strong>
+          高雄機場只有一個國際航廈，所以不用擔心走錯。電梯／手扶梯上 3 樓後，左手邊就是 check-in 大廳。
+        </li>
+        <li>
+          <strong>找虎航櫃台：認那隻「老虎立牌」🐯</strong>
+          虎航在高雄的固定櫃台號為 <strong>13–16 號櫃台</strong>（虎航在小港只有一個櫃位區，現場依當日航班指派，認準虎將吉祥物立牌就對了）。報到時請出示護照即可。
+        </li>
+        <li>
+          <strong>強烈建議：起飛前 48 小時上虎航官網／App 線上自助報到</strong>
+          高雄→韓國航線有開放網路報到。完成後拿到電子登機證，到機場走「自助託運行李櫃台」走特別通道，比一般櫃台快 5 倍。提醒：自助報到無法選位，兩人有可能被分開坐，<strong>建議事先付費選位坐一起</strong>。
+        </li>
+        <li>
+          <strong>託運行李 + 安檢 + 出境</strong>
+          虎航經濟艙不含行李額度，若有買行李額一定要報到時掛行李。完成後右轉前往出境大廳辦安檢、查驗護照。
+        </li>
+        <li>
+          <strong>免稅店 & 登機門</strong>
+          安檢後可以逛免稅店、用餐。登機門資訊以航班顯示為準，<strong>登機時間通常為起飛前 30 分鐘開始</strong>。
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 入境準備 ============ -->
+<section class="container" style="padding-top: 0;">
+  <div class="section-title">
+    <span class="section-num">— ✈ Before You Fly —</span>
+    <h2>出發前 72 小時準備</h2>
+    <span class="kor">출국 전 준비</span>
+  </div>
+  <p class="section-intro">2026 年韓國入境規定對台灣旅客超友善——三項文件中你<strong>只需要填一個「電子入境卡」</strong>，其他兩個都免辦。以下是最新的入境準備清單。</p>
+
+  <div class="day-section" style="margin-bottom: 0;">
+    <!-- 三項文件總覽 -->
+    <div class="rec-grid" style="margin-top: 0;">
+      <!-- K-ETA -->
+      <div class="rec-card" style="background: linear-gradient(135deg, #E8F8F9 0%, #FFFFFF 100%); border-left: 4px solid var(--teal);">
+        <span class="tag" style="color: var(--teal-deep);">— 文件 1 · 免辦 —</span>
+        <h4>K-ETA 電子旅行許可</h4>
+        <p style="font-size: 24px; color: var(--teal); font-weight: 700; margin: 8px 0;">✅ 不用辦</p>
+        <p>台灣旅客免申請 K-ETA 的優惠延長至 <strong>2026/12/31</strong>。你跟先生這次去完全免辦，省下 ₩10,300 / 人。</p>
+      </div>
+
+      <!-- Q-CODE -->
+      <div class="rec-card" style="background: linear-gradient(135deg, #E8F8F9 0%, #FFFFFF 100%); border-left: 4px solid var(--teal);">
+        <span class="tag" style="color: var(--teal-deep);">— 文件 2 · 免辦 —</span>
+        <h4>Q-CODE 健康狀態調查</h4>
+        <p style="font-size: 24px; color: var(--teal); font-weight: 700; margin: 8px 0;">✅ 不用辦</p>
+        <p>自 <strong>2024 年 9 月 1 日起</strong>，台灣旅客入境韓國無需填寫 Q-Code。檢疫已全面取消。</p>
+      </div>
+
+      <!-- 電子入境卡 -->
+      <div class="rec-card" style="background: linear-gradient(135deg, #FFD4E5 0%, #F3E9FB 100%); border-left: 4px solid var(--pink); transform: scale(1.02);">
+        <span class="tag" style="color: #C73E7D;">— 文件 3 · 必辦 —</span>
+        <h4>電子入境卡 e-Arrival Card</h4>
+        <p style="font-size: 24px; color: var(--pink); font-weight: 700; margin: 8px 0;">⚠️ 要填</p>
+        <p>取代紙本入境卡，<strong>出發前 72 小時內</strong>線上填寫即可。免費、5 分鐘搞定。</p>
+        <a href="https://www.e-arrivalcard.go.kr/portal/main/index.do?locale=CH" target="_blank" rel="noopener" style="display: inline-block; margin-top: 14px; padding: 8px 16px; background: var(--pink); color: white; border-radius: 100px; text-decoration: none; font-weight: 700; font-size: 13px; letter-spacing: 0.05em;">📝 前往填寫官網 →</a>
+      </div>
+    </div>
+
+    <!-- 重點提醒 -->
+    <div class="highlight-box" style="margin-top: 40px;">
+      <h3>📝 電子入境卡：什麼時候、在哪裡填？</h3>
+      <p style="font-size: 17px; margin-bottom: 20px;"><strong>建議在台灣家裡先填好，不要等到首爾才填！</strong></p>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px;">
+        <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 14px; backdrop-filter: blur(10px);">
+          <h4 style="font-family: 'Playfair Display', serif; font-size: 18px; margin-bottom: 10px; color: #FFD4E5;">📅 最佳填寫時間</h4>
+          <p style="font-size: 15px; line-height: 1.8;">出發 <strong>6/11 (四) 16:00</strong> 起飛<br>→ 最早可填：<strong>6/8 (一)</strong><br>→ 最理想填寫日：<strong>6/9–6/10</strong><br><br><span style="font-size: 13px; opacity: 0.85;">⚠️ 注意：限定 72 小時內，太早填會失效需重新提交</span></p>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 14px; backdrop-filter: blur(10px);">
+          <h4 style="font-family: 'Playfair Display', serif; font-size: 18px; margin-bottom: 10px; color: #FFD4E5;">💻 怎麼填？</h4>
+          <p style="font-size: 15px; line-height: 1.8;">官網：<a href="https://www.e-arrivalcard.go.kr/portal/main/index.do?locale=CH" target="_blank" rel="noopener" style="color: #FFD4E5; text-decoration: underline; font-weight: 700;">e-arrivalcard.go.kr</a><br>有中文介面、5 分鐘搞定<br><br><span style="font-size: 14px;">可<strong>掃描護照</strong>自動帶入資料，免手key</span></p>
+        </div>
+      </div>
+
+      <!-- 大型 CTA 按鈕 -->
+      <div style="text-align: center; margin-top: 30px;">
+        <a href="https://www.e-arrivalcard.go.kr/portal/main/index.do?locale=CH" target="_blank" rel="noopener" class="cta-button" style="display: inline-block; padding: 18px 42px; background: linear-gradient(135deg, #FF6BAA 0%, #FFD4E5 100%); color: var(--purple-deep); border-radius: 100px; text-decoration: none; font-weight: 700; font-size: 18px; box-shadow: 0 8px 24px rgba(255, 107, 170, 0.4); letter-spacing: 0.03em; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+          ✈️ 立即前往填寫電子入境卡 →
+        </a>
+        <p style="font-size: 13px; margin-top: 12px; opacity: 0.8; font-style: italic;">點擊開啟韓國官方網站（中文簡體介面）</p>
+      </div>
+    </div>
+
+    <!-- 填寫流程 -->
+    <h4 style="font-family: 'Playfair Display', serif; font-size: 24px; color: var(--purple-deep); margin: 40px 0 20px;">📋 電子入境卡填寫步驟</h4>
+
+    <div class="transport-box metro">
+      <div class="icon-row"><span class="ico">💻</span> 線上填寫 5 步驟</div>
+      <ol>
+        <li><strong>進入官網 <a href="https://www.e-arrivalcard.go.kr/portal/main/index.do?locale=CH" target="_blank" rel="noopener" style="color: var(--pink); font-weight: 700; text-decoration: underline;">e-arrivalcard.go.kr</a></strong>，切換到中文介面，點「個人申報」→「申報」</li>
+        <li><strong>上傳護照個資頁照片</strong>，系統會 OCR 自動辨識護照號碼、姓名、國籍等基本資料</li>
+        <li><strong>填寫旅遊資訊</strong>：
+          <ul style="margin-top: 6px; margin-left: 20px;">
+            <li>入境日期：2026/06/11｜航班號：IT662</li>
+            <li>出境日期：2026/06/15｜航班號：IT663</li>
+            <li>入境目的：觀光旅遊</li>
+            <li>住宿地址：32-2 Seongmisan-ro 26-gil, Mapo-gu, Seoul</li>
+            <li>聯絡電話：填台灣手機號或飯店電話 +82-2-334-3966</li>
+          </ul>
+        </li>
+        <li><strong>檢查資料無誤後提交</strong>，系統會產生確認頁</li>
+        <li><strong>截圖或下載 PDF 保存</strong>（雖然韓國入境官不一定會檢查，但有備份較安心）</li>
+      </ol>
+      <p style="margin-top: 14px; font-size: 14px; color: var(--ink-soft);">💡 <strong>你和先生兩個人都要各自填一份</strong>（每人一份獨立的申報）</p>
+    </div>
+
+    <!-- SeS 自動通關建議 -->
+    <div class="transport-box train" style="margin-top: 16px;">
+      <div class="icon-row"><span class="ico">⚡</span> 加碼：抵達後辦 SeS 自動通關（免費，下次來用）</div>
+      <p>SeS（Smart Entry Service）是韓國的自動通關系統，<strong>免費、效期 5 年</strong>。這次入境後可以順手辦，下次再來韓國就能 10 秒快速通關！</p>
+      <ul style="margin-top: 8px;">
+        <li><strong>辦理地點</strong>：金浦機場、仁川機場、釜山金海機場都有 SeS 註冊中心</li>
+        <li><strong>需要</strong>：晶片護照 + 年滿 17 歲 + 大約 5 分鐘採集指紋與人臉</li>
+        <li><strong>這次旅程</strong>：第一次入境還是要走人工通道，過關後再去辦理</li>
+        <li><strong>下次來韓</strong>：直接走自動通道，10–15 秒通關，且不用再填入境卡</li>
+      </ul>
+    </div>
+
+    <!-- 出發前準備清單 -->
+    <h4 style="font-family: 'Playfair Display', serif; font-size: 24px; color: var(--purple-deep); margin: 40px 0 20px;">✅ 出發前完整清單</h4>
+
+    <div class="rec-grid">
+      <div class="rec-card">
+        <span class="tag">— D-7 前 —</span>
+        <h4>📱 買好 eSIM / SIM 卡</h4>
+        <p>KKday、Klook 平台預訂韓國上網卡，下機立即能用。建議買 5–7 天吃到飽方案。</p>
+      </div>
+      <div class="rec-card">
+        <span class="tag">— D-7 前 —</span>
+        <h4>💳 兌換韓元現金</h4>
+        <p>台灣銀行先換少量（如 ₩100,000），到韓國再換更划算。建議帶台幣現鈔到明洞「大使館換錢所」。</p>
+      </div>
+      <div class="rec-card">
+        <span class="tag">— D-7 前 —</span>
+        <h4>🎫 訂好 KTX 單程票</h4>
+        <p>6/13 首爾→釜山<strong>單程</strong>即可（回程跟朋友包車）。Korail 官網或 KKday 都可訂，越早越多座位。</p>
+      </div>
+      <div class="rec-card">
+        <span class="tag">— D-3 前 —</span>
+        <h4>📥 下載必裝 APP</h4>
+        <p>NAVER Map、Subway Korea、Kakao T、Papago、Weverse。先註冊好帳號。</p>
+      </div>
+      <div class="rec-card" style="background: var(--pink-soft); border-left: 4px solid var(--pink);">
+        <span class="tag" style="color: #C73E7D;">— D-2 ⭐ —</span>
+        <h4>✈️ 填電子入境卡</h4>
+        <p><strong>6/9–6/10 線上填寫</strong>，<a href="https://www.e-arrivalcard.go.kr/portal/main/index.do?locale=CH" target="_blank" rel="noopener" style="color: #C73E7D; font-weight: 700; text-decoration: underline;">e-arrivalcard.go.kr</a>，兩人各一份，截圖保存。</p>
+      </div>
+      <div class="rec-card" style="background: var(--pink-soft); border-left: 4px solid var(--pink);">
+        <span class="tag" style="color: #C73E7D;">— D-2 ⭐ —</span>
+        <h4>📲 虎航線上自助報到</h4>
+        <p>起飛前 48 小時開放，線上完成報到並付費選位（兩人坐一起）。</p>
+      </div>
+      <div class="rec-card">
+        <span class="tag">— D-1 —</span>
+        <h4>🧳 行李整理</h4>
+        <p>確認：行動電源放隨身行李、護照效期 6 個月以上、ARMY BOMB 充飽電 💜</p>
+      </div>
+      <div class="rec-card">
+        <span class="tag">— D-Day 6/11 —</span>
+        <h4>🚇 14:00 前到高雄機場</h4>
+        <p>起飛前 2 小時抵達，預留報到、安檢、出境時間。捷運紅線到「高雄國際機場站」即可。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 住宿 ============ -->
+<section class="container" style="padding-top: 0;">
+  <div class="section-title">
+    <span class="section-num">— 03</span>
+    <h2>Where We Stay</h2>
+    <span class="kor">숙소 정보</span>
+  </div>
+
+  <div class="accommodation">
+    <span class="tag">— SEOUL HOMEBASE · 首爾五晚 —</span>
+    <h3>Park Avenue Guesthouse</h3>
+    <p class="addr">📍 32-2, Seongmisan-ro 26-gil, Mapo-gu, Seoul（首爾麻浦區城山洞）</p>
+    <p style="color: var(--ink-soft); font-size: 15px; line-height: 1.8; margin-bottom: 16px;">
+      位在<strong>城美山村</strong>的安靜住宅巷弄，距弘大、望遠、合井都是步行可達。Google 評分 4.3 ⭐，老闆 Tommy & Anna 親切會英文，提供傳統早餐（每天換菜色），鄰近線型公園適合散步。
+    </p>
+    <span class="nearest">🚇 最近地鐵站：望遠站（6號線）2 號出口，步行約 8–10 分鐘</span>
+  </div>
+</section>
+
+<!-- ============ T-money 卡 ============ -->
+<section class="container" style="padding-top: 0;">
+  <div class="section-title">
+    <span class="section-num">— 04</span>
+    <h2>Your T-money Cards</h2>
+    <span class="kor">교통카드 충전</span>
+  </div>
+  <p class="section-intro">你已經有<strong>普通 T-money 卡</strong>和<strong>BTS 限定卡</strong>各一張，兩個人剛剛好一人一張，這次完全不用買新卡！💜 以下是兩張卡的儲值與使用重點。</p>
+
+  <div class="day-section" style="margin-bottom: 0;">
+    <!-- 重點觀念 -->
+    <div class="highlight-box" style="margin-top: 0;">
+      <h3>💜 重點觀念：兩張卡其實是同一張</h3>
+      <p>BTS 限定卡是 T-money 的<strong>聯名版本</strong>——只是卡面換成防彈設計，卡片右下角一樣印著「T-Money Card」logo，背後系統完全相同。所以：</p>
+      <ul style="margin-top: 16px; margin-left: 20px; line-height: 1.9;">
+        <li>✓ <strong>儲值方式一模一樣</strong>，便利商店、地鐵站機台都能加值</li>
+        <li>✓ <strong>使用範圍一樣</strong>：地鐵、公車、計程車、便利商店、超商購物</li>
+        <li>✓ <strong>全國通用</strong>：首爾、釜山、KTX、機場巴士都能刷（這次南下釜山看演唱會剛好用得上）</li>
+        <li>✓ <strong>轉乘優惠也一樣</strong>：30 分鐘內地鐵↔公車轉乘有折扣</li>
+      </ul>
+    </div>
+
+    <!-- 儲值方式 -->
+    <h4 style="font-family: 'Playfair Display', serif; font-size: 24px; color: var(--purple-deep); margin: 40px 0 20px;">🏪 兩種儲值方式</h4>
+
+    <!-- 便利商店 -->
+    <div class="transport-box" style="background: linear-gradient(135deg, #FFF8F0 0%, #FFE9D6 100%); border-left-color: var(--coral);">
+      <div class="icon-row"><span class="ico">🏪</span> 方式 1：便利商店儲值（最方便）</div>
+      <p style="margin-bottom: 10px;"><strong>並非只有 7-11，韓國四大便利商店都可以儲值：</strong></p>
+      <ul>
+        <li><strong>GS25</strong>（綠藍色招牌，韓國數量最多）</li>
+        <li><strong>CU</strong>（紫色招牌，第二多）</li>
+        <li><strong>7-ELEVEN</strong>（橘綠招牌）</li>
+        <li><strong>emart24、Ministop、Story Way</strong></li>
+      </ul>
+      <p style="margin-top: 12px;">💡 <strong>看門口貼紙</strong>，有 T-money 標誌就能儲值。在首爾街頭 GS25 和 CU 比 7-11 還常見，看到哪家方便就進去。</p>
+      <p style="margin-top: 10px;"><strong>儲值步驟超簡單</strong>：</p>
+      <ol style="margin-top: 6px;">
+        <li>把卡片拿給店員，說 <strong>「T-money, charge, 30,000 won, please」</strong>（金額自己決定）</li>
+        <li>付現金（<strong>便利商店儲值只能用現金，不接受刷卡</strong>）</li>
+        <li>店員刷一下就完成了，整個過程 30 秒</li>
+      </ol>
+      <p style="margin-top: 10px;">💰 <strong>每次最低 ₩1,000、最高 ₩90,000，卡片儲值上限 ₩500,000</strong></p>
+    </div>
+
+    <!-- 地鐵站機台 -->
+    <div class="transport-box metro" style="margin-top: 16px;">
+      <div class="icon-row"><span class="ico">🚇</span> 方式 2：地鐵站自助儲值機（24 小時可用）</div>
+      <ol>
+        <li>找到剪票口附近的<strong>儲值機（Reload Machine）</strong>，地鐵站通常都有好幾台</li>
+        <li>螢幕點選<strong>「中文」</strong>介面（有簡體中文）</li>
+        <li>選擇 <strong>「充值交通卡」</strong></li>
+        <li>把卡片放到指定的 IC 卡感應區</li>
+        <li>螢幕會顯示目前餘額，選擇要加值的金額</li>
+        <li>投入現金（紙鈔投紙鈔口、硬幣投硬幣口）</li>
+        <li>儲值完成前<strong>不要移動卡片</strong>，完成後按確認</li>
+      </ol>
+      <p style="margin-top: 10px;">⚠️ <strong>提醒</strong>：儲值機只收<strong>現金</strong>，請先準備好韓元。仁川/金浦機場、各大地鐵站都有機台。</p>
+    </div>
+
+    <!-- 給 Puma 的特別提醒 -->
+    <div class="rec-grid" style="margin-top: 30px;">
+      <div class="rec-card">
+        <span class="tag">— 出發前 —</span>
+        <h4>✓ 先確認卡片可用</h4>
+        <p>T-money 長時間沒用偶爾會出現感應不良。到韓國後第一次過閘前，建議先在地鐵站機台<strong>查詢餘額</strong>確認讀卡正常。</p>
+      </div>
+      <div class="rec-card">
+        <span class="tag">— 抵達當天 —</span>
+        <h4>✓ 金浦機場儲值點</h4>
+        <p>金浦機場地下 1 樓便利商店、地鐵站入口的儲值機都可以。<strong>建議第一次先儲 ₩20,000–30,000</strong>，5 天剛好不會剩太多。</p>
+      </div>
+      <div class="rec-card">
+        <span class="tag">— 演唱會日 —</span>
+        <h4>💜 帶 BTS 卡去釜山！</h4>
+        <p>BTS 限定卡這次去釜山看演唱會用，超有紀念意義。<strong>釜山地鐵、KTX 都能刷</strong>，全國通用。</p>
+      </div>
+      <div class="rec-card">
+        <span class="tag">— 想再收藏 —</span>
+        <h4>🛍 韓國各種聯名卡</h4>
+        <p>韓國便利商店、地鐵站還能買到 BT21、Line Friends、Kakao Friends、寶可夢、Sticky Monster Lab 等聯名 T-money 卡，可當伴手禮收藏。</p>
+      </div>
+      <div class="rec-card">
+        <span class="tag">— 退費 —</span>
+        <h4>💰 餘額怎麼辦？</h4>
+        <p>離韓前若卡內<strong>餘額 ₩20,000 以下</strong>，便利商店即可退款（手續費 ₩500）。超過 ₩20,000 需到 T-money 總部辦理，<strong>建議留著下次再來韓國用</strong>，卡片本身沒有效期。</p>
+      </div>
+      <div class="rec-card">
+        <span class="tag">— 實用句 —</span>
+        <h4>💬 韓文小教室</h4>
+        <p>儲值：충전 (chung-jeon)<br>「請幫我儲值三萬元」：<br><strong>삼만원 충전해 주세요</strong><br>(sam-man-won chung-jeon-hae ju-se-yo)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 金浦到飯店交通 ============ -->
+<section class="container" style="padding-top: 0;">
+  <div class="section-title">
+    <span class="section-num">— 05</span>
+    <h2>金浦機場 → 望遠飯店</h2>
+    <span class="kor">공항 → 숙소</span>
+  </div>
+  <p class="section-intro">飛機 19:45 落地，預計 20:30 前能完成入境、行李、出關。從金浦到飯店最划算又最快的方式是<strong>地鐵 9 號線→換 6 號線</strong>，全程約 35–40 分鐘。</p>
+
+  <div class="day-section" style="margin-bottom: 0;">
+    <div class="transport-box metro">
+      <div class="icon-row"><span class="ico">🚇</span> 推薦路線：地鐵 9 號線 → 合井站轉 6 號線</div>
+      <ol>
+        <li>抵達金浦機場後跟著「<strong>지하철 Subway</strong>」指標，搭手扶梯下到 <strong>地下 3–4 樓 9 號線月台</strong>。</li>
+        <li>先到自助售票機購買 <strong>T-money 交通卡</strong>（建議買，往後 5 天全韓國通用）或單程票。也可使用 WowPass。</li>
+        <li>搭 <span class="line-tag l9">9</span> <strong>9 號線（金色）「江南方向（一般車）」</strong>，搭 6 站到 <strong>「鹽倉站（염창역）」</strong>不對！直接搭到 <strong>「堂山站（당산역）」</strong>下車。<br>※ 注意：別搭「急行車」會跳過你要轉乘的站。</li>
+        <li>在堂山站轉 <span class="line-tag l2">2</span> 2 號線（綠色）一站到 <strong>「合井站（합정역）」</strong>。</li>
+        <li>在合井站轉 <span class="line-tag l6">6</span> <strong>6 號線（咖啡色）往「應岩方向」</strong>，搭兩站到 <strong>「望遠站（망원역）」</strong>。</li>
+        <li>從 <strong>2 號出口</strong>出站，沿著 Poeun-ro 往北走，遇到 Seongmisan-ro 26-gil 左轉，步行約 8 分鐘抵達 Park Avenue Guesthouse。</li>
+      </ol>
+      <p style="margin-top: 12px; font-size: 14px; color: var(--ink-soft);">💰 車資約 ₩1,500｜⏱ 全程 35–40 分鐘｜🧳 全程有手扶梯，行李不用扛樓梯</p>
+    </div>
+
+    <div class="transport-box train" style="margin-top: 16px;">
+      <div class="icon-row"><span class="ico">🚆</span> 替代方案：機場快線 AREX → 弘大入口轉地鐵</div>
+      <ol>
+        <li>金浦機場地下 2 樓搭 <span class="line-tag arex">A</span> <strong>AREX 普通車（藍色車身）往首爾站方向</strong>，記得不是橘色直達車。</li>
+        <li>搭一站約 14 分鐘到 <strong>弘大入口站</strong>，下車轉 2 號線一站到合井，再轉 6 號線到望遠站。</li>
+        <li>車資約 ₩1,500，<strong>適合行李超多時，AREX 車內有放行李空間。</strong></li>
+      </ol>
+    </div>
+
+    <div class="transport-box" style="margin-top: 16px;">
+      <div class="icon-row"><span class="ico">🚕</span> 最輕鬆：計程車 / Kakao T 叫車</div>
+      <ul>
+        <li>金浦機場到望遠約 25 分鐘，車資約 <strong>₩15,000–20,000</strong>（含夜間 20% 加成）。</li>
+        <li>下載 <strong>Kakao T App</strong>，註冊海外手機號 + 信用卡即可叫車，比馬路攔車更安心。</li>
+        <li>適合：累、行李重、時間晚的時候。兩個人分攤其實 CP 值不低。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DAY 1 ============ -->
+<section class="container" style="padding-top: 0;">
+  <div class="day-section">
+    <div class="day-header">
+      <div class="day-badge"><span class="small">DAY</span><span class="big">01</span></div>
+      <div class="day-info">
+        <div class="date-line">— 6 / 11 (Thu) ㆍ 6월 11일 —</div>
+        <h3>Hello, Seoul.</h3>
+        <p class="tagline">飛抵金浦・入住麻浦・弘大初夜散步</p>
+      </div>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <span class="timeline-time">14:00</span>
+        <h4 class="timeline-title">高雄機場報到出境</h4>
+        <p class="timeline-desc">抵達高雄小港機場 3 樓國際線出境大廳，找虎航 13-16 號櫃台或自助託運區報到（請見前面報到指南）。</p>
+      </div>
+
+      <div class="timeline-item gold">
+        <span class="timeline-time">14:30 – 15:30</span>
+        <h4 class="timeline-title">🍱 機場吃飽再上飛機（重要！）</h4>
+        <p class="timeline-desc">完成報到、過安檢後，<strong>建議在出境後的候機區好好吃一餐</strong>，因為虎航沒加購機上餐點，又不能帶外食 🙅</p>
+        <div class="transport-box" style="background: linear-gradient(135deg, #FFF8F0 0%, #FFE9D6 100%); border-left-color: var(--coral);">
+          <div class="icon-row"><span class="ico">⚠️</span> 虎航外食規定（請務必看完）</div>
+          <ul>
+            <li><strong>官方明文禁止外食</strong>：除嬰兒奶粉、藥物外，其餘自備食物一律不得在機上食用</li>
+            <li><strong>連冷／熱水都不提供</strong>，所以泡麵、即溶飲品也無法沖泡</li>
+            <li><strong>實務上</strong>：虎航算是廉航中對外食「管最嚴」的一家，被空服員勸阻的案例不少</li>
+            <li><strong>礦泉水、罐裝飲料</strong>通常不太會管，但有味道的食物（便當、鹽酥雞、有湯有醬）絕對 NG</li>
+          </ul>
+        </div>
+
+        <h5 style="margin-top: 16px; margin-bottom: 10px; color: var(--purple-deep); font-size: 16px;">💡 三種務實做法</h5>
+        <div class="rec-grid">
+          <div class="rec-card" style="border-top: 4px solid var(--coral);">
+            <span class="tag">— 方案 A · ⭐ 推薦 —</span>
+            <h4>機場吃飽再登機</h4>
+            <p>14:30 報到完 → 過完安檢直接在<strong>高雄機場 3 樓出境候機區</strong>找摩斯、星巴克、簡餐或便利商店用餐，登機前才吃完。上機睡到首爾，下機正好弘大宵夜時間 🍜</p>
+          </div>
+          <div class="rec-card" style="border-top: 4px solid var(--gold);">
+            <span class="tag">— 方案 B —</span>
+            <h4>機上偷帶小零食</h4>
+            <p><strong>OK</strong>：無味餅乾、堅果、能量棒、糖果<br><strong>NG</strong>：泡麵、便當、鹽酥雞、任何有味道的食物<br>空服員推餐車時別吃，等他們走遠快速解決 ✓</p>
+          </div>
+          <div class="rec-card" style="border-top: 4px solid var(--teal);">
+            <span class="tag">— 方案 C —</span>
+            <h4>官網加購機上餐</h4>
+            <p>虎航有古早味肉燥貢丸糯米飯、泰式打拋野菇飯，網路評價不錯。<strong>官網事先加購比機上現買便宜</strong>，約 NT$200-280。</p>
+          </div>
+        </div>
+
+        <p class="timeline-desc" style="margin-top: 14px;">📌 <strong>給 Puma 的建議</strong>：航程 3h45m 不算短，建議「機場吃飽 + 帶包餅乾應急 + 帶瓶礦泉水」最輕鬆。20:30 抵達望遠時，肚子也剛好還有空間吃宵夜～</p>
+      </div>
+
+      <div class="timeline-item">
+        <span class="timeline-time">16:00 ✈ 19:45</span>
+        <h4 class="timeline-title">IT662 飛往金浦</h4>
+        <p class="timeline-desc">飛行時間約 3h45m。在飛機上小睡一下，下飛機立刻醒著到首爾。<strong>提醒：出發前 48–72 小時記得已經填好「電子入境卡 e-Arrival Card」</strong>（<a href="https://www.e-arrivalcard.go.kr/portal/main/index.do?locale=CH" target="_blank" rel="noopener" style="color: var(--pink); font-weight: 700; text-decoration: underline;">點我前往填寫</a>），K-ETA 與 Q-CODE 台灣旅客都免辦。</p>
+      </div>
+
+      <div class="timeline-item purple">
+        <span class="timeline-time">20:00 – 21:00</span>
+        <h4 class="timeline-title">入境＋搭地鐵到望遠</h4>
+        <p class="timeline-desc">完成入境、領行李、買 T-money 卡，依照「金浦 → 望遠」交通指南，預計 21:00 前能 check-in 飯店。</p>
+        <div class="transport-box metro">
+          <div class="icon-row"><span class="ico">🚇</span> 路線速覽</div>
+          金浦機場 <span class="line-tag l9">9</span> → 堂山站 <span class="line-tag l2">2</span> → 合井站 <span class="line-tag l6">6</span> → 望遠站 2 號出口 → 步行 8 分
+        </div>
+      </div>
+
+      <div class="timeline-item pink">
+        <span class="timeline-time">21:30 – 23:00</span>
+        <h4 class="timeline-title">放行李後的弘大初夜散步</h4>
+        <p class="timeline-desc">從望遠走或搭一站地鐵到合井／弘大入口，吃個宵夜熱身韓國行。</p>
+        <div class="rec-grid">
+          <div class="rec-card">
+            <span class="tag">— Late Night Eat —</span>
+            <h4>八色烤肉（팔색삼겹살）弘大店</h4>
+            <p>八種口味五花肉一次嚐遍，店家烤好給你不慌不忙，是台灣人來韓必吃。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Snack —</span>
+            <h4>弘大壽司郎 / 二代家拉麵</h4>
+            <p>飛了一天想吃熱湯麵，二代家招牌豚骨醬油拉麵營業到深夜，超療癒。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Stroll —</span>
+            <h4>弘大徒步街塗鴉牆</h4>
+            <p>晚上街頭藝人開唱、燈光燦爛，感受 K-pop 之都的青春氣息，但別玩太晚明天還有滿滿行程。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DAY 2 ============ -->
+<section class="container" style="padding-top: 0;">
+  <div class="day-section">
+    <div class="day-header">
+      <div class="day-badge"><span class="small">DAY</span><span class="big">02</span></div>
+      <div class="day-info">
+        <div class="date-line">— 6 / 12 (Fri) ㆍ 6월 12일 —</div>
+        <h3>Hanbok & Hanok.</h3>
+        <p class="tagline">古宮與韓屋・益善洞與廣藏市場的午後</p>
+      </div>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <span class="timeline-time">08:00 – 09:30</span>
+        <h4 class="timeline-title">飯店早餐 + 望遠站出發</h4>
+        <p class="timeline-desc">Park Avenue 提供傳統韓式早餐（10:30 截止入場，準時去吃），吃飽走 8 分鐘到望遠站。</p>
+      </div>
+
+      <div class="timeline-item purple">
+        <span class="timeline-time">09:30 – 10:30</span>
+        <h4 class="timeline-title">前往景福宮</h4>
+        <div class="transport-box metro">
+          <div class="icon-row"><span class="ico">🚇</span> 望遠站 → 景福宮</div>
+          望遠站 <span class="line-tag l6">6</span> 搭 4 站到「孔德站」轉 <span class="line-tag l5">5</span> 搭到「光化門站」（2 號出口，步行 5 分到景福宮）。或更簡單：望遠 → 合井 → 弘大入口 → 換 2 號線到乙支路三街 → 換 3 號線到景福宮站。總時間 35–40 分。
+        </div>
+      </div>
+
+      <div class="timeline-item teal">
+        <span class="timeline-time">10:30 – 13:00</span>
+        <h4 class="timeline-title">景福宮 ✕ 北村韓屋村</h4>
+        <p class="timeline-desc"><strong>穿韓服免景福宮門票</strong>，景福宮附近有多家韓服租借（建議事先 KKday 預約）。看 11:00 守門將交班儀式，然後沿著三清洞、香遠亭散步，再走到北村韓屋村俯瞰整座首爾。<br><br>💡 <strong>提醒：週二景福宮休館</strong>，週五前往剛好。</p>
+        <div class="rec-grid">
+          <div class="rec-card">
+            <span class="tag">— Must See —</span>
+            <h4>景福宮 + 香遠亭</h4>
+            <p>朝鮮王朝 500 年正宮，香遠亭水中六角亭是必拍角度。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Photo Spot —</span>
+            <h4>北村韓屋村八景</h4>
+            <p>第五景是俯瞰韓屋屋脊與首爾塔的經典構圖。記得低音量、別打擾居民。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item gold">
+        <span class="timeline-time">13:00 – 14:30</span>
+        <h4 class="timeline-title">益善洞 — 文青韓屋咖啡巷</h4>
+        <p class="timeline-desc">北村走完搭 <span class="line-tag l3">3</span> 一站到安國，再走或搭一站到鐘路三街站 4 號出口。益善洞是把老韓屋改裝的咖啡街，韓劇《鬼怪》、《德魯納酒店》拍攝地，每一家都漂亮到想全部拍。</p>
+        <div class="rec-grid">
+          <div class="rec-card">
+            <span class="tag">— Café —</span>
+            <h4>樂園驛 낙원역</h4>
+            <p>復古鐵道月台主題咖啡廳，必拍車廂座位。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Lunch —</span>
+            <h4>昌華堂 창화당</h4>
+            <p>益善洞韓屋餃子湯麵店，份量足、湯頭清爽。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item pink">
+        <span class="timeline-time">14:30 – 17:00</span>
+        <h4 class="timeline-title">廣藏市場（광장시장）覓食</h4>
+        <p class="timeline-desc">從鐘路三街站 <span class="line-tag l1">1</span> 號線往東搭一站到鍾路五街站，8 號出口出來就是廣藏市場。<strong>Netflix《街頭美食鬥士》</strong>都來這拍。</p>
+        <div class="rec-grid">
+          <div class="rec-card">
+            <span class="tag">— Iconic —</span>
+            <h4>順熙婆綠豆煎餅</h4>
+            <p>市場裡最有名的綠豆煎餅，配馬格利酒一級棒。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Must Try —</span>
+            <h4>麻藥紫菜包飯</h4>
+            <p>一口一個的迷你紫菜飯卷，沾芥末醬油，根本停不下來。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Brave —</span>
+            <h4>生章魚與生牛肉</h4>
+            <p>愛挑戰可以試試活章魚塊（章魚會在嘴裡跳舞），不敢的也別錯過生拌牛肉。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item purple">
+        <span class="timeline-time">17:30 – 21:00</span>
+        <h4 class="timeline-title">明洞逛街 + 蔘雞湯晚餐</h4>
+        <p class="timeline-desc">搭 <span class="line-tag l1">1</span> 從鐘路五街到鐘閣轉 <span class="line-tag l2">2</span> 一站到乙支路入口，走到明洞商圈。明洞晚上人潮鼎盛，化妝品、衣服採購黃金時段。</p>
+        <div class="rec-grid">
+          <div class="rec-card">
+            <span class="tag">— Dinner —</span>
+            <h4>大韓蔘雞湯 / 百濟蔘雞湯</h4>
+            <p>明洞老字號蔘雞湯，全雞燉得軟爛，配人蔘酒喝下去整個人都暖了。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Beauty —</span>
+            <h4>Olive Young 明洞旗艦店</h4>
+            <p>韓系美妝一站搞定，所有 KOL 必推商品這裡通通有，記得退稅。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Sweet —</span>
+            <h4>明洞餃子 / 街邊烤年糕</h4>
+            <p>邊逛邊嚐，韓國街邊小吃才是真正療癒系。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <span class="timeline-time">21:30</span>
+        <h4 class="timeline-title">回望遠飯店休息</h4>
+        <p class="timeline-desc">乙支路入口 <span class="line-tag l2">2</span> 直達合井，再轉 <span class="line-tag l6">6</span> 到望遠。明天要早起搭 KTX，今晚早點睡 💤</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DAY 3 ============ -->
+<section class="container" style="padding-top: 0;">
+  <div class="day-section">
+    <div class="day-header">
+      <div class="day-badge"><span class="small">DAY</span><span class="big">03</span></div>
+      <div class="day-info">
+        <div class="date-line">— 6 / 13 (Sat) ㆍ 6월 13일 ㆍ 演唱會日 —</div>
+        <h3>To Busan, with Love.</h3>
+        <p class="tagline">💜 ARIRANG IN BUSAN — 等了四年的這一天</p>
+      </div>
+    </div>
+
+    <!-- 演唱會主視覺 -->
+    <div class="concert-section">
+      <span class="concert-label">★ BTS WORLD TOUR ★</span>
+      <h3>ARIRANG IN BUSAN</h3>
+      <p class="venue">📍 釜山亞運主競技場（Busan Asiad Main Stadium）｜🕐 6/13 (Sat) 19:00 開演</p>
+
+      <div class="concert-grid">
+        <div>
+          <h4>Pre-Concert</h4>
+          <ul>
+            <li><strong>17:00</strong> 建議提早 2 小時到場拿應援棒、買周邊、進場安檢</li>
+            <li><strong>17:30</strong> 換上紫色穿搭，準備好 ARMY BOMB</li>
+            <li><strong>18:30</strong> 開場 VCR 預告播放，先把眼淚擦乾</li>
+            <li><strong>19:00</strong> Showtime — 防彈登場 💜💜💜</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Tips for ARMY</h4>
+          <ul>
+            <li><strong>應援棒同步</strong> 別忘記更新 Bluetooth pairing</li>
+            <li><strong>水與點心</strong> 場內可帶寶特瓶水，但禁帶外食</li>
+            <li><strong>防曬與外套</strong> 釜山 6 月白天 28°C，夜晚 22°C 微涼</li>
+            <li><strong>散場交通</strong> 演唱會後地鐵會超擠，建議散場後等 30 分鐘再走，或預先訂 KKday 接駁巴士</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- 行程細節 -->
+    <h4 style="font-family: 'Playfair Display', serif; font-size: 24px; color: var(--purple-deep); margin: 40px 0 24px;">⏰ 6/13 完整時間軸</h4>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <span class="timeline-time">07:30</span>
+        <h4 class="timeline-title">早起準備出發 — 輕裝南下</h4>
+        <p class="timeline-desc"><strong>大行李通通留在 Park Avenue</strong>（晚上會回來睡），只帶演唱會必備品的小包：護照、ARMY BOMB、行動電源、防曬、薄外套、化妝補品、現金信用卡。輕裝出門最舒服 💜</p>
+      </div>
+
+      <div class="timeline-item purple">
+        <span class="timeline-time">08:30 – 09:30</span>
+        <h4 class="timeline-title">望遠站 → 首爾站</h4>
+        <div class="transport-box metro">
+          <div class="icon-row"><span class="ico">🚇</span> 詳細路線：望遠 → 合井 → 首爾站</div>
+          <ol>
+            <li>飯店步行 8 分到 <strong>望遠站 2 號出口</strong>。</li>
+            <li>搭 <span class="line-tag l6">6</span> 6 號線往「應岩」反方向，<strong>實際應搭往「鳳花山方向」</strong>2 站到 <strong>合井站（합정역）</strong>。</li>
+            <li>在合井站轉 <span class="line-tag l2">2</span> 2 號線往乙支路入口方向，搭 4 站到 <strong>弘大入口站（홍대입구역）</strong>。</li>
+            <li>在弘大入口站轉 <span class="line-tag arex">A</span> <strong>機場快線 AREX 普通車（藍色）往首爾站方向</strong>，一站到 <strong>首爾站</strong>。</li>
+            <li>跟著「KTX」指標走到 KTX 候車大廳，建議至少提早 30 分鐘到。</li>
+          </ol>
+          <p style="margin-top: 12px; font-size: 14px;">⏱ 全程約 40–45 分鐘｜💰 ₩1,800</p>
+        </div>
+      </div>
+
+      <div class="timeline-item teal">
+        <span class="timeline-time">10:00 – 12:30</span>
+        <h4 class="timeline-title">KTX 京釜線首爾 → 釜山</h4>
+        <div class="transport-box train">
+          <div class="icon-row"><span class="ico">🚄</span> KTX 預訂與搭乘</div>
+          <ul>
+            <li><strong>建議車次</strong>：10:00–10:30 出發班次，2 小時 15 分後抵達釜山站，約 12:30 抵達。</li>
+            <li><strong>票價</strong>：經濟艙約 ₩60,000、商務艙約 ₩84,000（單程）。</li>
+            <li><strong>預訂方式</strong>：Korail 官網（letskorail.com）／KKday／Klook 提早 1 個月買比較有座位。也可考慮 <strong>KR Pass</strong> 韓國鐵路通票。</li>
+            <li><strong>取票</strong>：首爾站 KTX 取票機掃 QR Code 即可，或直接電子票上車刷。</li>
+            <li><strong>車上有 Wi-Fi、廁所、有插座</strong>，可以睡飽飽養精蓄銳。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <span class="timeline-time">12:30 – 14:30</span>
+        <h4 class="timeline-title">釜山站抵達 + 午餐</h4>
+        <p class="timeline-desc">釜山站 KTX 出口直接連 <span class="line-tag l1">1</span> 釜山地鐵 1 號線（橘色）。因為輕裝出門，下車後直接去吃午餐就好，不用寄行李。</p>
+
+        <div class="transport-box">
+          <div class="icon-row"><span class="ico">🍜</span> 釜山站周邊午餐</div>
+          <ul>
+            <li><strong>站前湯飯一條街</strong>：釜山名物豬肉湯飯（돼지국밥），機張湯飯、密陽湯飯都很有名。</li>
+            <li><strong>釜山站 2 樓美食街</strong>：時間趕的話這裡有快速選擇。</li>
+          </ul>
+        </div>
+
+        <p class="timeline-desc" style="margin-top: 14px;">💡 <strong>關於先生在你聽演唱會時等待的咖啡廳</strong>：他可以在釜山站附近、或一起到亞運場附近後再找。詳細推薦見下面區塊。</p>
+      </div>
+
+      <div class="timeline-item purple">
+        <span class="timeline-time">15:00 – 16:30</span>
+        <h4 class="timeline-title">前往釜山亞運主競技場</h4>
+        <div class="transport-box metro">
+          <div class="icon-row"><span class="ico">🚇</span> 釜山站 → 亞運主競技場</div>
+          <ol>
+            <li>釜山站搭 <span class="line-tag l1">1</span> 1 號線（橘色）<strong>往「老圃方向」</strong>，搭 12 站到 <strong>「蓮山站（연산역）」</strong>。</li>
+            <li>在蓮山站<strong>轉 <span class="line-tag l3">3</span> 3 號線（咖啡色／棕色）</strong>往「大渚方向」，搭 2 站到 <strong>「綜合運動場站（종합운동장역 / Sports Complex）」</strong>。</li>
+            <li>從 <strong>1 或 9 號出口</strong>出站，步行約 5–8 分鐘抵達釜山亞運主競技場（Busan Asiad Main Stadium）。</li>
+          </ol>
+          <p style="margin-top: 12px; font-size: 14px;">⏱ 全程約 40–45 分鐘｜💰 ₩1,600｜🎯 也可改搭計程車約 ₩15,000，演唱會日大塞建議地鐵</p>
+        </div>
+      </div>
+
+      <div class="timeline-item gold">
+        <span class="timeline-time">17:00 – 19:00</span>
+        <h4 class="timeline-title">先入場、領應援物、預熱情緒 💜</h4>
+        <p class="timeline-desc">建議 17:00 前抵達場館。先生可以在你進場後啟動「咖啡廳模式」（見下方）。</p>
+      </div>
+
+      <div class="timeline-item pink">
+        <span class="timeline-time">19:00 – 22:00</span>
+        <h4 class="timeline-title">🎤 BTS WORLD TOUR 'ARIRANG' IN BUSAN</h4>
+        <p class="timeline-desc">這就是這趟旅程的核心。盡情享受 💜 拍照拍影片，但也記得抬頭好好看舞台、感受全場合唱的瞬間，這些記憶比影片動人一萬倍。</p>
+      </div>
+
+      <div class="timeline-item teal">
+        <span class="timeline-time">22:00 – 03:00</span>
+        <h4 class="timeline-title">🚐 包車與朋友一起回首爾</h4>
+        <p class="timeline-desc">與朋友一起包車回首爾，省去隔天 KTX 拉行李的麻煩，車程約 4–5 小時，凌晨抵達望遠飯店。</p>
+        <div class="transport-box train">
+          <div class="icon-row"><span class="ico">🚐</span> 包車回首爾小提醒</div>
+          <ul>
+            <li><strong>會合地點</strong>：演唱會散場後，與朋友事先約好包車上車點（建議綜合運動場站 1 號出口或場館外指定區）</li>
+            <li><strong>散場混亂</strong>：6 萬人同時離場，找人會很混亂，<strong>提前用 KakaoTalk 互傳定位</strong>，並約好「無論等多久都在 OO 點碰面」</li>
+            <li><strong>車上補給</strong>：散場前先在便利商店買水、暖暖包、簡單食物，車程長要顧好體力</li>
+            <li><strong>舒適小物</strong>：頸枕、輕便毯子，車上能睡多少算多少，把握黃金睡眠時間</li>
+            <li><strong>飯店通知</strong>：包車前先 LINE / Email 告知 Park Avenue 你會深夜回飯店，避免被當無人 check-in</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <span class="timeline-time">03:00 – 03:30</span>
+        <h4 class="timeline-title">🏠 抵達望遠飯店，倒頭就睡</h4>
+        <p class="timeline-desc">凌晨抵達 Park Avenue，輕聲洗個澡、卸妝就上床。<strong>把鬧鐘設稍晚一點</strong>，明天讓自己睡飽再出門 💤</p>
+      </div>
+    </div>
+
+    <!-- 先生等待專區 -->
+    <div class="highlight-box">
+      <h3>👨 給先生：你的「演唱會期間」陪伴指南</h3>
+      <p>當太太進場享受 3 小時 BTS 時，你有幾個好選擇。亞運主競技場位在<strong>釜山地鐵 3 號線「綜合運動場站」和「思直站（사직역 / Sajik）」</strong>之間，這個區域咖啡廳、書店、超市都有，下面是先生的最佳作戰地圖：</p>
+
+      <div class="rec-grid" style="margin-top: 20px;">
+        <div class="rec-card" style="background: rgba(255,255,255,0.95);">
+          <span class="tag">— Café · 步行 3 分 —</span>
+          <h4>Mega Coffee 思直站店</h4>
+          <p style="color: var(--ink-soft);">韓國國民連鎖咖啡，CP 值超高，營業到 22:30。一杯美式 ₩1,500 起，待上 3 小時剛剛好。位於 145 Asiad-daero, Dongnae-gu。</p>
+        </div>
+        <div class="rec-card" style="background: rgba(255,255,255,0.95);">
+          <span class="tag">— 汗蒸幕 · 搭 30 分地鐵 —</span>
+          <h4>SPA LAND Centum City</h4>
+          <p style="color: var(--ink-soft);">釜山最大汗蒸幕，韓國最大百貨內，可待 4 小時。3 號線從綜合運動場站搭到「Centum City 站」約 20 分。可吃可睡可泡湯，完美殺時間。</p>
+        </div>
+        <div class="rec-card" style="background: rgba(255,255,255,0.95);">
+          <span class="tag">— 24小時汗蒸幕 —</span>
+          <h4>HILL SPA 海雲台</h4>
+          <p style="color: var(--ink-soft);">24 小時營業、5 層樓設施完整。如果太太想看完演唱會再會合也 OK。從亞運場搭 3 號線到「Centum City」轉 2 號線到海雲台。</p>
+        </div>
+        <div class="rec-card" style="background: rgba(255,255,255,0.95);">
+          <span class="tag">— 美食 · Sports Complex 站 —</span>
+          <h4>思直球場周邊燒酒街</h4>
+          <p style="color: var(--ink-soft);">附近有 HomePlus（大賣場兼美食街）、燒烤店、釜山豬肉湯飯店。一個人吃飯也很自在，喝兩杯燒酒等老婆出來剛剛好。</p>
+        </div>
+        <div class="rec-card" style="background: rgba(255,255,255,0.95);">
+          <span class="tag">— 文青走遠一點 —</span>
+          <h4>田浦咖啡街（전포카페거리）</h4>
+          <p style="color: var(--ink-soft);">釜山最潮咖啡街，3 號線「Sports Complex」搭 6 站到「西面」站再走 5 分。Strut Coffee、Object Cafe 都是評分 4.5+ 名店。</p>
+        </div>
+        <div class="rec-card" style="background: rgba(255,255,255,0.95);">
+          <span class="tag">— 經典 —</span>
+          <h4>釜山書城 / 全國連鎖星巴克</h4>
+          <p style="color: var(--ink-soft);">思直站附近也有教保文庫釜山店和 Starbucks，喜歡安靜閱讀的話這裡最舒服。</p>
+        </div>
+      </div>
+
+      <p style="margin-top: 24px; font-size: 15px; opacity: 0.9;">📱 <strong>建議</strong>：兩人事先約好散場後的會合地點（綜合運動場站 1 號出口最方便），下載 KakaoTalk 互傳定位，因為現場手機訊號可能會卡。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DAY 4 ============ -->
+<section class="container" style="padding-top: 0;">
+  <div class="day-section">
+    <div class="day-header">
+      <div class="day-badge"><span class="small">DAY</span><span class="big">04</span></div>
+      <div class="day-info">
+        <div class="date-line">— 6 / 14 (Sun) ㆍ 6월 14일 —</div>
+        <h3>Slow Sunday in Seoul.</h3>
+        <p class="tagline">睡到自然醒 → 聖水洞咖啡巡禮 → 林蔭大道 → 望遠市場宵夜</p>
+      </div>
+    </div>
+
+    <!-- 開場提醒 -->
+    <div class="transport-box" style="background: linear-gradient(135deg, #F3E9FB 0%, #FFD4E5 100%); border-left-color: var(--purple); margin-bottom: 24px;">
+      <div class="icon-row" style="color: var(--purple-deep);"><span class="ico">💤</span> 昨晚凌晨才到飯店——今天就好好放鬆吧</div>
+      <p style="font-size: 15px; color: var(--ink-soft);">演唱會的興奮 + 凌晨包車回首爾，今天身體一定累。<strong>不用排太緊湊的行程</strong>，睡飽再出門。Park Avenue 早餐 10:30 收，可以放棄不吃沒關係，外面有更多選擇。</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <span class="timeline-time">11:00 – 12:00</span>
+        <h4 class="timeline-title">😴 睡飽起床、悠閒整理</h4>
+        <p class="timeline-desc">把昨天的應援棒、紀念周邊小心收好，整理一下心情。窗外是 6 月的麻浦陽光，沖個澡準備出門。</p>
+      </div>
+
+      <div class="timeline-item teal">
+        <span class="timeline-time">12:00 – 13:30</span>
+        <h4 class="timeline-title">🥣 望遠在地早午餐</h4>
+        <p class="timeline-desc">直接步行就有超多選擇，不用搭車。望遠這區是首爾人最愛的「巷弄餐廳天堂」。</p>
+        <div class="rec-grid">
+          <div class="rec-card">
+            <span class="tag">— 暖胃首選 —</span>
+            <h4>望遠豬肉湯飯店</h4>
+            <p>釜山名物在首爾的代表，熱湯配米飯，給昨天累壞的身體一份溫暖。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Brunch —</span>
+            <h4>望遠站咖啡廳早午餐</h4>
+            <p>望遠站周邊許多文青早午餐店，鬆餅、班尼迪克蛋、義式咖啡應有盡有。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— 排隊名店 —</span>
+            <h4>Salt 0 鹽味麵包店</h4>
+            <p>望遠在地名店，鹹奶油麵包必試。可外帶到漢江公園野餐。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item pink">
+        <span class="timeline-time">14:00 – 17:30</span>
+        <h4 class="timeline-title">☕ 聖水洞 — 首爾的布魯克林</h4>
+        <p class="timeline-desc">下午精神回來了，搭地鐵到首爾最潮的工業風文青區。</p>
+        <div class="transport-box metro">
+          <div class="icon-row"><span class="ico">🚇</span> 望遠 → 聖水</div>
+          望遠站 <span class="line-tag l6">6</span> 搭 2 站到合井，轉 <span class="line-tag l2">2</span> 2 號線（內環）一路搭到聖水站。約 35–40 分鐘。
+        </div>
+        <div class="rec-grid">
+          <div class="rec-card">
+            <span class="tag">— Iconic Café —</span>
+            <h4>Cafe Onion 聖水店</h4>
+            <p>老倉庫改建的網美咖啡名店，必點鹽味奶油可頌與蛋黃酥。Google 4.2 ⭐，超過 3000 則評論。</p>
+          </div>
+          <div class="rec-card" style="border-color: var(--pink);">
+            <span class="tag">— 💜 ARMY 必朝聖 —</span>
+            <h4>Café Farben</h4>
+            <p>BTS RM 妹妹經營的咖啡廳！演唱會餘溫未散，今天來這裡剛剛好。氣氛安靜舒服。Google 4.7 ⭐。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Shopping —</span>
+            <h4>聖水洞咖啡街 + 選物店</h4>
+            <p>韓國設計師品牌、二手選物、書店、概念店，文青集中地。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Sweet —</span>
+            <h4>ongeundal 鹽味麵包</h4>
+            <p>聖水超人氣鹽味奶油麵包專賣店，三層樓含頂樓座位區。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Iconic Spot —</span>
+            <h4>D Museum / LCDC Seoul</h4>
+            <p>聖水洞地標複合空間，1F 選物、2F 展覽、頂樓拍照，文青朝聖必訪。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Snack —</span>
+            <h4>Mil Toast 米吐司</h4>
+            <p>聖水洞排隊吐司專賣店，韓國女團最愛打卡點，必試招牌奶油糖吐司。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item gold">
+        <span class="timeline-time">17:30 – 19:30</span>
+        <h4 class="timeline-title">🛍 新沙洞林蔭大道採購（Optional）</h4>
+        <p class="timeline-desc">如果體力還行，可以再前進新沙洞林蔭大道（가로수길）——首爾最美的時尚街。如果累了，跳過直接回望遠也 OK。</p>
+        <div class="transport-box metro">
+          <div class="icon-row"><span class="ico">🚇</span> 聖水 → 新沙洞</div>
+          聖水站 <span class="line-tag l2">2</span> 2 號線搭到江南站轉 <span class="line-tag l3">3</span> 3 號線一站到新沙站，8 號出口。或直接搭 2 號線到三成換 LINE 也可。
+        </div>
+        <div class="rec-grid">
+          <div class="rec-card">
+            <span class="tag">— Shopping —</span>
+            <h4>韓系設計師品牌街</h4>
+            <p>從新沙站 8 號出口往北一條街，兩側都是設計師選物店、ZARA、MUJI、Apple Store。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Café —</span>
+            <h4>Anthracite 林蔭大道店</h4>
+            <p>韓國精品咖啡品牌，林蔭大道分店空間優美，逛累喝杯手沖。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item purple">
+        <span class="timeline-time">20:00 – 22:00</span>
+        <h4 class="timeline-title">🌙 回望遠 — 望遠市場宵夜</h4>
+        <p class="timeline-desc">不論是從聖水或新沙出發，搭 <span class="line-tag l2">2</span> 到合井轉 <span class="line-tag l6">6</span> 到望遠（40 分內）。<strong>望遠市場（망원시장）</strong>就在飯店附近，最適合飯後散步來覓食。</p>
+        <div class="rec-grid">
+          <div class="rec-card">
+            <span class="tag">— Local Fave —</span>
+            <h4>HoonHoon 糖餅（훈훈호떡）</h4>
+            <p>望遠市場排隊名店，糖餅外酥內爆漿，必試起司粉口味。<strong>週一公休</strong>，週日來剛好開著！Google 4.5 ⭐。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Café —</span>
+            <h4>Portrait Coffeebar</h4>
+            <p>望遠市場巷子裡的精品咖啡 + 法式吐司隱藏店，老闆親切會英文。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Eat —</span>
+            <h4>釜山大原魚糕（부산대원어묵）</h4>
+            <p>市場裡魚糕、辣炒年糕、紫菜飯卷一次滿足，當地人最愛的便宜小店。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <span class="timeline-time">22:30</span>
+        <h4 class="timeline-title">💤 早點睡，明天還要逛街採購</h4>
+        <p class="timeline-desc">回飯店把今天的戰利品收好，順便整理大行李準備明天退房。明天是最後一天，把握時間最後採購戰！</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DAY 5 ============ -->
+<section class="container" style="padding-top: 0;">
+  <div class="day-section">
+    <div class="day-header">
+      <div class="day-badge"><span class="small">DAY</span><span class="big">05</span></div>
+      <div class="day-info">
+        <div class="date-line">— 6 / 15 (Mon) ㆍ 6월 15일 —</div>
+        <h3>Last Day, Last Shop.</h3>
+        <p class="tagline">飯店退房 → 明洞 / 弘大採購 → 飛回高雄</p>
+      </div>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <span class="timeline-time">10:00 – 11:00</span>
+        <h4 class="timeline-title">退房 + 寄行李</h4>
+        <p class="timeline-desc">Park Avenue 通常可以幫忙寄放行李到下午，或直接帶到金浦機場寄放在 locker（金浦機場有大型行李寄存）。</p>
+      </div>
+
+      <div class="timeline-item pink">
+        <span class="timeline-time">11:00 – 16:00</span>
+        <h4 class="timeline-title">最後採購戰</h4>
+        <p class="timeline-desc">三選一：</p>
+        <div class="rec-grid">
+          <div class="rec-card">
+            <span class="tag">— Option A —</span>
+            <h4>明洞最後衝刺</h4>
+            <p>Olive Young、MUSINSA 旗艦店、SPAO、化妝品大採購。從望遠搭 6 → 合井 2 → 乙支路入口，約 30 分。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Option B —</span>
+            <h4>弘大 / 合井</h4>
+            <p>弘大商圈年輕品牌多，AK&、KT&G 想像庭園、各種潮店。離飯店近，方便回來拿行李。</p>
+          </div>
+          <div class="rec-card">
+            <span class="tag">— Option C —</span>
+            <h4>樂天超市買零食</h4>
+            <p>金浦機場旁有<strong>樂天超市金浦店</strong>，買最後一刻韓國零食、海苔、辣麵、燒酒，又能直接到機場。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item gold">
+        <span class="timeline-time">16:30 – 17:30</span>
+        <h4 class="timeline-title">前往金浦機場</h4>
+        <div class="transport-box metro">
+          <div class="icon-row"><span class="ico">🚇</span> 望遠 → 金浦機場</div>
+          <ol>
+            <li>望遠站 <span class="line-tag l6">6</span> 搭 2 站到合井。</li>
+            <li>合井站 <span class="line-tag l2">2</span> 搭 1 站到當山，再轉 <span class="line-tag l9">9</span> 搭直達金浦機場。<br>或：合井 → 弘大入口 → 換 <span class="line-tag arex">A</span> AREX 一站到金浦機場（更快！14 分）。</li>
+            <li>建議起飛前 2.5 小時抵達金浦，<strong>17:00–17:30 之間到最理想</strong>。</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <span class="timeline-time">17:30 – 20:00</span>
+        <h4 class="timeline-title">退稅 + 報到 + 安檢</h4>
+        <p class="timeline-desc">金浦機場退稅櫃台在出境前。記得：</p>
+        <ul style="margin-left: 20px; color: var(--ink-soft); font-size: 15px; line-height: 1.8;">
+          <li>單筆滿 ₩30,000 才能退稅，<strong>結帳時直接出示護照刷退</strong>是最省事的方式（事後 KIOSK 退要排隊）。</li>
+          <li>虎航金浦回程需<strong>到櫃台辦理</strong>（自助報到限去程），請預留時間。</li>
+          <li>記得在飛機上完成<strong>台灣海關線上申報</strong>，回到高雄走快速通關。</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item purple">
+        <span class="timeline-time">20:35 ✈ 22:40</span>
+        <h4 class="timeline-title">IT663 返回高雄</h4>
+        <p class="timeline-desc">飛行時間約 3h05m。落地高雄已經很晚了，<strong>建議事先約機場接送或請家人接機</strong>，週一晚上小港捷運末班車約 23:00 收。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 旅遊小提醒 ============ -->
+<section class="container" style="padding-top: 0;">
+  <div class="section-title">
+    <span class="section-num">— 06</span>
+    <h2>Travel Tips & Essentials</h2>
+    <span class="kor">여행 팁</span>
+  </div>
+
+  <div class="tips-section">
+    <div class="tips-grid">
+      <div class="tip-card">
+        <h4>📱 必裝 APP</h4>
+        <p><strong>NAVER Map</strong>（韓國 Google Map）<br><strong>Subway Korea</strong> 地鐵路線中文版<br><strong>Kakao T</strong> 叫車<br><strong>Papago</strong> 翻譯<br><strong>BTS Weverse</strong> 演唱會通知</p>
+      </div>
+      <div class="tip-card">
+        <h4>💳 你的兩張卡剛好夠用</h4>
+        <p>你已有的 <strong>T-money 卡</strong> + <strong>BTS 限定卡</strong> 兩張一人一張剛剛好！BTS 卡只是聯名版，功能與普通 T-money 完全一樣，到便利商店儲值方式相同（詳見第 04 區）。</p>
+      </div>
+      <div class="tip-card">
+        <h4>🌐 網路 + 入境</h4>
+        <p>建議出發前買<strong>韓國 eSIM 或 SIM 卡</strong>（KKday、Klook 便宜）。<br><br>2026 入境台灣旅客只需辦：<br>✅ <strong>電子入境卡</strong>（出發前 48–72h 線上填）<br>❌ K-ETA 免辦至 2026/12/31<br>❌ Q-CODE 2024/9 起台灣旅客免填<br><br>👉 詳細流程見上方第 02 區</p>
+      </div>
+      <div class="tip-card">
+        <h4>💰 預算估算（兩人）</h4>
+        <p><strong>首爾住宿</strong>：5 晚約 NT$12,500<br><strong>KTX 單程（首爾→釜山）</strong>：兩人 NT$4,000<br><strong>包車回首爾</strong>：與朋友分攤<br><strong>餐飲＋交通</strong>：每天約 NT$3,000<br><strong>購物 + 演唱會周邊</strong>：彈性</p>
+      </div>
+      <div class="tip-card">
+        <h4>🌤 6 月首爾 ✕ 釜山天氣</h4>
+        <p>首爾日 28°C / 夜 18°C<br>釜山日 25°C / 夜 19°C<br>梅雨季前緣，<strong>建議帶輕便折傘 + 薄外套</strong>。演唱會日如果有暴雨備案需注意主辦方公告。</p>
+      </div>
+      <div class="tip-card">
+        <h4>🎤 演唱會 Survival Kit</h4>
+        <p>✓ ARMY BOMB（記得充電）<br>✓ 透明小包（韓國場館規定）<br>✓ 換洗 T-shirt 與毛巾<br>✓ 行動電源（不能託運）<br>✓ 演唱會周邊現金 ₩100,000 預備</p>
+      </div>
+      <div class="tip-card">
+        <h4>🍴 飲食重點</h4>
+        <p>晚餐通常 17:00 才開店、22:00 收<br>韓國餐廳大多<strong>低消為一人一份</strong>（不能一人吃飯）<br>水通常自取（餐桌冰水免費）<br>記得學一句「請給我紙巾」: 휴지 주세요</p>
+      </div>
+      <div class="tip-card">
+        <h4>🛍 退稅須知</h4>
+        <p>單筆滿 ₩30,000 可退稅<br>結帳時直接出示護照刷即時退最方便<br>金浦 / 仁川機場都有退稅 KIOSK<br><strong>離境後不能退</strong>，記得在韓國境內辦完</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Footer ============ -->
+<footer>
+  <div class="heart">💜</div>
+  <p>To Puma & 先生</p>
+  <p style="font-size: 14px; margin-top: 4px;">May your trip be filled with kimchi, K-pop, and lots of love.</p>
+  <p style="font-size: 13px; margin-top: 16px; opacity: 0.5; font-family: 'Inter', sans-serif; font-style: normal;">2026 · KOREA · ARIRANG ✦ 좋은 여행 되세요!</p>
+</footer>
+
+</body>
+</html>
